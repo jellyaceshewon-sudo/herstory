@@ -161,3 +161,32 @@ if (storyForm) {
     });
 
 }
+
+const animatedStories = document.querySelectorAll(".story-card");
+
+if (animatedStories.length > 0 &&
+    "IntersectionObserver" in window &&
+    !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+
+    const storyObserver = new IntersectionObserver(function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.remove("story-hidden");
+                entry.target.classList.add("story-visible");
+                storyObserver.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.1
+    });
+
+    animatedStories.forEach(function(card) {
+        card.classList.add("story-hidden");
+        storyObserver.observe(card);
+    });
+
+}
