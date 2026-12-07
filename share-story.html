@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Share Your Story — HerStory</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            HER<span>STORY.</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="issue.html">The Issue</a>
+            <a href="stories.html">Women's Stories</a>
+            <a href="resources.html">Resources</a>
+            <a href="animation.html">Animation</a>
+        </nav>
+
+        <a href="share-story.html" class="nav-button active">
+            Share Your Story
+        </a>
+
+    </header>
+
+    <main>
+
+        <section class="share-heading">
+
+            <p class="eyebrow">05 / SHARE YOUR STORY</p>
+
+            <h1>
+                YOUR VOICE<br>
+                <span>MATTERS.</span>
+            </h1>
+
+            <p>
+                Your identity is yours.
+                Your experiences are valid.
+                Your story deserves to be heard.
+            </p>
+
+        </section>
+
+        <section class="share-section">
+
+            <div class="share-artwork">
+
+                <img src="assets/images/red-halo.png"
+                     class="share-halo"
+                     alt="">
+
+                <img src="assets/images/hero-woman.png"
+                     class="share-woman"
+                     alt="Artwork representing women's identity">
+
+
+                <div class="share-quote">
+
+                    <h2>
+                        There is power<br>
+                        in being <span>heard.</span>
+                    </h2>
+
+                    <p>
+                        HER NAME. HER VOICE. HER STORY.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="share-form-container">
+
+                <p class="eyebrow">A SPACE FOR YOUR VOICE</p>
+
+                <h2>Tell your story.</h2>
+
+                <p class="form-intro">
+                    Explore how your story could be shared.
+                    This is a student project demonstration.
+                    Please use fictional or non-sensitive information.
+                    Nothing entered here is sent or stored by HerStory.
+                </p>
+
+                <form id="storyForm">
+
+                    <div class="form-group">
+
+                        <label for="authorName">
+                            Your Name (Optional)
+                        </label>
+
+                        <input type="text"
+                               id="authorName"
+                               maxlength="60"
+                               placeholder="Enter a name">
+
+                    </div>
+
+                    <div class="checkbox-group">
+
+                        <input type="checkbox"
+                               id="anonymous">
+
+                        <label for="anonymous">
+                            I prefer to remain anonymous.
+                        </label>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="storyCategory">
+                            Story Category
+                        </label>
+
+                        <select id="storyCategory" required>
+
+                            <option value="">
+                                Select a category
+                            </option>
+
+                            <option value="Identity">
+                                Identity
+                            </option>
+
+                            <option value="Education">
+                                Education
+                            </option>
+
+                            <option value="Freedom">
+                                Freedom
+                            </option>
+
+                            <option value="Resilience">
+                                Resilience
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="storyTitle">
+                            Story Title
+                        </label>
+
+                        <input type="text"
+                               id="storyTitle"
+                               placeholder="Give your story a title"
+                               maxlength="100"
+                               required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="storyMessage">
+                            Your Story
+                        </label>
+
+                        <textarea id="storyMessage"
+                                  rows="8"
+                                  minlength="30"
+                                  maxlength="1500"
+                                  placeholder="Every story begins somewhere..."
+                                  required></textarea>
+
+                        <p id="characterCount">
+                            0 / 1500 characters
+                        </p>
+
+                    </div>
+
+                    <div class="checkbox-group consent-group">
+
+                        <input type="checkbox"
+                               id="storyConsent"
+                               required>
+
+                        <label for="storyConsent">
+                            I understand that this is a demonstration
+                            and my story will not be submitted or published.
+                        </label>
+
+                    </div>
+
+                    <button type="submit" class="submit-story">
+                        PREVIEW MY STORY &#8599;
+                    </button>
+
+                </form>
+
+                <div id="storySuccess" hidden>
+
+                    <span class="success-symbol">&#10003;</span>
+
+                    <h3>Your voice matters.</h3>
+
+                    <p id="successMessage"></p>
+
+                    <p>
+                        This demonstration is complete.
+                        Your information has not been sent
+                        or saved by HerStory.
+                    </p>
+
+                    <button id="writeAnother"
+                            type="button">
+                        WRITE ANOTHER STORY
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="share-ending">
+
+            <p class="eyebrow">A REMINDER</p>
+
+            <h2>
+                You are more than<br>
+                the names others give you.
+            </h2>
+
+            <p>
+                You deserve to be recognized
+                for who you are.
+            </p>
+
+            <a href="stories.html" class="hero-button">
+                EXPLORE MORE STORIES &#8599;
+            </a>
+
+        </section>
+
+    </main>
+
+
+<footer class="site-footer">
+    <p>HERSTORY &copy; 2026</p>
+    <a href="about.html">ABOUT HERSTORY</a>
+    <p>Her name. Her voice. Her story.</p>
+</footer>
+
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
